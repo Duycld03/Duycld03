@@ -1,44 +1,25 @@
 # Duy Nguyễn (Duycld03)
 
-Hi — I’m Duy Nguyễn (Duycld03), a Software Developer focused on building web and mobile applications. I primarily work with C#, JavaScript/Node.js, and Flutter (Dart), and I also have experience with Java and C++.
+Hi — I’m **Duy Nguyễn**, a Software Engineer focused on building resilient backend services, fullstack web architectures, and modern mobile applications.
 
-## 🔭 Current focus
-- Building and maintaining full‑stack and mobile projects with emphasis on clean code, performance, and user experience.
-
-## 💼 Core skills
-- Languages: C#, JavaScript, Dart (Flutter), TypeScript, Java, C++
-- Frontend: Vue, React, HTML/CSS, responsive design
-- Backend: .NET (C#), Node.js, RESTful APIs
-- Mobile: Flutter (Dart)
-- Tools: Git, Docker, CI/CD, unit testing
-
-## ⭐ Featured projects (recommended pins)
-- techdaily — New project (C# + Vue + TypeScript)
-  - Tech composition: C# (≈55.5%), Vue (≈30.5%), TypeScript (≈11.8%)
-  - https://github.com/Duycld03/techdaily
-
-- motellease — Motel rental management (C# + Vue)
-  - Tech composition: C# (≈63%), Vue (≈28.9%), TypeScript (≈7.7%)
-  - https://github.com/Duycld03/motellease
-
-- Boarding-house-booking — Boarding/room booking app (JavaScript)
-  - Tech composition: JavaScript (≈94.4%), CSS
-  - https://github.com/Duycld03/Boarding-house-booking
-
-- puzzle_app — Puzzle/game app (Flutter + native code)
-  - Tech composition: Dart (≈66.1%), C++/CMake (native)
-  - https://github.com/Duycld03/puzzle_app
-
-## 📌 Profile improvement suggestions
-- Pin the four projects above (techdaily, motellease, Boarding-house-booking, puzzle_app).
-- Ensure each featured repo has a clear README: purpose, run instructions, demo/screenshots, and license.
-- Add badges (build, license, tests) at the top of each README.
-- Add CONTRIBUTING.md if you want external contributions.
-- Add contact info and portfolio/demo links in the profile README when available.
-
-## 📫 Contact
-- Email: truongduy2003@gmail.com
+🌐 **Portfolio Website**: [https://duycld03.github.io](https://duycld03.github.io)  
+📫 **Contact**: [truongduy2003@gmail.com](mailto:truongduy2003@gmail.com)
 
 ---
 
-If you want edits (shorter bio, different job title like “Software Engineer”, or additional links), tell me and I’ll update the README and commit the change.
+## 🔭 Current Focus
+- Engineering clean, scalable fullstack architectures (.NET 10, Nuxt 4, Astro 5).
+- Designing resilient data models, spaced-repetition engines, and AI-assisted developer tools.
+
+## 💼 Core Skills
+- **Languages**: C#, TypeScript, JavaScript, Dart (Flutter), SQL
+- **Backend & Systems**: .NET 10 (C# 13), ASP.NET Core, Clean Architecture, REST & RPC APIs, PostgreSQL (pgvector), Redis
+- **Frontend & Web**: Nuxt 4, Vue 3, Astro 5, Tailwind CSS, Responsive & Accessible UI
+- **DevOps & Infrastructure**: Docker, Nginx, Linux, GitHub Actions, OpenSpec
+
+## ⭐ Featured Projects
+- **[Duycld03.github.io](https://github.com/Duycld03/Duycld03.github.io)** — Personal developer portfolio website built with Astro 5, Tailwind CSS, and zero-JS static delivery.
+- **[TechDaily](https://github.com/Duycld03/techdaily)** — Micro-learning & senior interview preparation platform (.NET 10 Clean Architecture + Nuxt 4 + Gemini AI).
+- **[MotelLease](https://github.com/Duycld03/motellease)** — Property & lease management platform with automated contract handling (C# + Vue 3).
+- **[Boarding-House-Booking](https://github.com/Duycld03/Boarding-house-booking)** — Room reservation and tenancy management application.
+- **[Puzzle App](https://github.com/Duycld03/puzzle_app)** — Cross-platform interactive puzzle game built with Flutter.
